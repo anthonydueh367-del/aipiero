@@ -7,7 +7,7 @@ const features = [
       </svg>
     ),
     title: "Workflow Automation",
-    description: "Automate repetitive tasks across your tools and systems with intelligent AI-driven workflows.",
+    description: "Run the repetitive work between your tools — approvals, handoffs, follow-ups — without writing custom scripts.",
   },
   {
     icon: (
@@ -16,7 +16,7 @@ const features = [
       </svg>
     ),
     title: "AI-Powered Decisions",
-    description: "Smart routing and decision-making built in. Let AI handle complex logic while you set the rules.",
+    description: "Set the rules; let AI handle the routing, classification, and judgement calls in between.",
   },
   {
     icon: (
@@ -25,7 +25,7 @@ const features = [
       </svg>
     ),
     title: "Easy Integration",
-    description: "Connect to your existing systems in minutes. Works with the tools you already use every day.",
+    description: "Set up integrations in minutes, not weeks. No custom development required.",
   },
   {
     icon: (
@@ -34,7 +34,7 @@ const features = [
       </svg>
     ),
     title: "Real-Time Analytics",
-    description: "Monitor performance and optimize continuously with dashboards and actionable insights.",
+    description: "See where every workflow is running, where it's stuck, and what to tune next.",
   },
   {
     icon: (
@@ -43,7 +43,7 @@ const features = [
       </svg>
     ),
     title: "Enterprise Security",
-    description: "Your data is protected with encryption, role-based access, and compliance-ready infrastructure.",
+    description: "Encryption in transit and at rest, role-based access, and the controls your security review will ask for.",
   },
   {
     icon: (
@@ -52,7 +52,7 @@ const features = [
       </svg>
     ),
     title: "24/7 Support",
-    description: "Dedicated support team and comprehensive documentation to help you every step of the way.",
+    description: "A real support team and clear docs, so you're never blocked waiting for an answer.",
   },
 ];
 
@@ -65,8 +65,8 @@ export default function Features() {
             Why AIPiero?
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-slate-400">
-            Everything you need to automate your business processes and scale
-            with confidence.
+            A practical set of tools to move repetitive work off your team&apos;s
+            plate.
           </p>
         </div>
 

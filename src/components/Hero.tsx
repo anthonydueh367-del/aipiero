@@ -6,19 +6,20 @@ export default function Hero() {
 
       <div className="relative z-10 mx-auto max-w-4xl text-center">
         <div className="mb-6 inline-block rounded-full border border-indigo-500/30 bg-indigo-500/10 px-4 py-1.5 text-sm text-indigo-300">
-          AI-Powered Business Automation
+          For operations teams
         </div>
 
         <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-          Automate Your Business{" "}
+          Automate the work{" "}
           <span className="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">
-            Processes with AI
+            that runs your business
           </span>
         </h1>
 
         <p className="mx-auto mb-10 max-w-2xl text-lg text-slate-400 sm:text-xl">
-          Save time, reduce errors, and scale your operations. AIPiero connects
-          your tools and automates workflows so you can focus on what matters.
+          AIPiero connects your tools and runs the workflows your team repeats
+          every week — fewer errors, less busywork, more time for the work that
+          needs a human.
         </p>
 
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">

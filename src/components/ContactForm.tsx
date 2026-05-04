@@ -69,9 +69,9 @@ export default function ContactForm() {
               />
             </svg>
           </div>
-          <h2 className="mb-4 text-3xl font-bold text-white">Thank You!</h2>
+          <h2 className="mb-4 text-3xl font-bold text-white">Thanks!</h2>
           <p className="text-lg text-slate-400">
-            We&apos;ve received your message and will be in touch shortly.
+            We got your message and will reply soon.
           </p>
         </div>
       </section>
@@ -83,11 +83,11 @@ export default function ContactForm() {
       <div className="mx-auto max-w-xl">
         <div className="mb-12 text-center">
           <h2 className="mb-4 text-3xl font-bold text-white sm:text-4xl">
-            Get In Touch
+            Get in Touch
           </h2>
           <p className="text-lg text-slate-400">
-            Ready to automate your business? Tell us about your needs and
-            we&apos;ll get back to you.
+            Tell us about the workflow you want to automate and we&apos;ll be
+            in touch.
           </p>
         </div>
 
@@ -153,7 +153,7 @@ export default function ContactForm() {
               value={formData.message}
               onChange={handleChange}
               className="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-3 text-white placeholder-slate-500 outline-none transition-colors focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500"
-              placeholder="Tell us about your automation needs..."
+              placeholder="Tell us about the workflow you'd like to automate..."
             />
           </div>
 

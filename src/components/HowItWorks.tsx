@@ -3,19 +3,19 @@ const steps = [
     number: "01",
     title: "Connect",
     description:
-      "Link your existing tools and data sources. AIPiero integrates with the platforms you already use.",
+      "Link the tools and data sources your team already uses.",
   },
   {
     number: "02",
     title: "Configure",
     description:
-      "Set up your automation rules with our intuitive AI assistant. No coding required.",
+      "Describe the workflow in plain language. The AI assistant turns it into rules — no code required.",
   },
   {
     number: "03",
     title: "Automate",
     description:
-      "Sit back while AIPiero handles the rest. Monitor results and optimize as you grow.",
+      "AIPiero runs the workflow in the background. Watch the results and refine as you go.",
   },
 ];
 
@@ -28,7 +28,7 @@ export default function HowItWorks() {
             How It Works
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-slate-400">
-            Get up and running in three simple steps.
+            Three steps from signup to running automations.
           </p>
         </div>
 

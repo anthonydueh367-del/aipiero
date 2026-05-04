@@ -3,23 +3,24 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
+const siteTitle = "AIPiero — Business process automation, powered by AI";
+const siteDescription =
+  "Connect your tools and run the workflows your team repeats — fewer errors, less busywork, more time for the work that needs a human.";
+
 export const metadata: Metadata = {
-  title: "AIPiero - AI Automation for Business Processes",
-  description:
-    "Automate your business processes with AI. Save time, reduce errors, and scale your operations with AIPiero's intelligent automation platform.",
+  title: siteTitle,
+  description: siteDescription,
   openGraph: {
-    title: "AIPiero - AI Automation for Business Processes",
-    description:
-      "Automate your business processes with AI. Save time, reduce errors, and scale your operations.",
+    title: siteTitle,
+    description: siteDescription,
     url: "https://aipiero.com",
     siteName: "AIPiero",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AIPiero - AI Automation for Business Processes",
-    description:
-      "Automate your business processes with AI. Save time, reduce errors, and scale your operations.",
+    title: siteTitle,
+    description: siteDescription,
   },
 };
 
